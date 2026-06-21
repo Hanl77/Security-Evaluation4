@@ -1,0 +1,141 @@
+% ============================================================================
+% Table 1: Comprehensive Security Analysis (p = 0.15)
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Comprehensive Security and Liveness Analysis of the Proposed Threshold Scheme under Moderate Attack ($p = 0.15$)}
+\label{tab:security_p015}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{c ccc ccc ccc}
+\hline\hline
+& \multicolumn{3}{c}{\textbf{Secrecy Failure $P_{\mathrm{sec}}$}} & \multicolumn{3}{c}{\textbf{Liveness Failure $P_{\mathrm{liv}}$}} & \multicolumn{3}{c}{\textbf{System Survival $P_{\mathrm{surv}}$}} \\
+\midrule
+$N$ \textbackslash $k$ & $k = \lfloor N/3 \rfloor$ & $k = \lfloor N/2 \rfloor$ & $k = \lceil 2N/3 \rceil$ & $k = \lfloor N/3 \rfloor$ & $k = \lfloor N/2 \rfloor$ & $k = \lceil 2N/3 \rceil$ & $k = \lfloor N/3 \rfloor$ & $k = \lfloor N/2 \rfloor$ & $k = \lceil 2N/3 \rceil$ \\
+\hline
+$6$  & $0.0477 \pm 0.0007$ & $0.0056 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.0056 \pm 0.0002$ & $0.0477 \pm 0.0007$ & $0.9523 \pm 0.0007$ & $0.9533 \pm 0.0007$ & $0.3764 \pm 0.0015$ \\
+$7$  & $0.0118 \pm 0.0003$ & $0.0118 \pm 0.0003$ & $0.0011 \pm 0.0001$ & $0.0118 \pm 0.0003$ & $0.0118 \pm 0.0003$ & $0.0823 \pm 0.0009$ & $0.9882 \pm 0.0003$ & $0.9882 \pm 0.0003$ & $0.9078 \pm 0.0009$ \\
+$8$  & $0.0510 \pm 0.0007$ & $0.0030 \pm 0.0002$ & $0.0001 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0219 \pm 0.0005$ & $0.1284 \pm 0.0010$ & $0.9490 \pm 0.0007$ & $0.9781 \pm 0.0005$ & $0.8505 \pm 0.0011$ \\
+$9$  & $0.0269 \pm 0.0005$ & $0.0059 \pm 0.0002$ & $0.0003 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0059 \pm 0.0002$ & $0.0588 \pm 0.0008$ & $0.9731 \pm 0.0005$ & $0.9941 \pm 0.0002$ & $0.9368 \pm 0.0008$ \\
+$10$ & $0.0768 \pm 0.0008$ & $0.0100 \pm 0.0003$ & $0.0001 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0015 \pm 0.0001$ & $0.0879 \pm 0.0009$ & $0.9232 \pm 0.0009$ & $0.9900 \pm 0.0003$ & $0.9120 \pm 0.0009$ \\
+$11$ & $0.0477 \pm 0.0007$ & $0.0031 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.0031 \pm 0.0002$ & $0.0477 \pm 0.0007$ & $0.9523 \pm 0.0007$ & $0.9969 \pm 0.0002$ & $0.9523 \pm 0.0007$ \\
+$12$ & $0.0712 \pm 0.0008$ & $0.0119 \pm 0.0003$ & $0.0007 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0045 \pm 0.0002$ & $0.0712 \pm 0.0008$ & $0.9288 \pm 0.0008$ & $0.9955 \pm 0.0002$ & $0.9288 \pm 0.0008$ \\
+$13$ & $0.0368 \pm 0.0006$ & $0.0056 \pm 0.0002$ & $0.0013 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0013 \pm 0.0001$ & $0.0368 \pm 0.0006$ & $0.9632 \pm 0.0006$ & $0.9987 \pm 0.0001$ & $0.9632 \pm 0.0006$ \\
+$14$ & $0.0510 \pm 0.0007$ & $0.0021 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.0002 \pm 0.0001$ & $0.0510 \pm 0.0007$ & $0.9490 \pm 0.0007$ & $0.9998 \pm 0.0001$ & $0.9490 \pm 0.0007$ \\
+$15$ & $0.0658 \pm 0.0008$ & $0.0067 \pm 0.0002$ & $0.0002 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0006 \pm 0.0001$ & $0.0658 \pm 0.0008$ & $0.9342 \pm 0.0008$ & $0.9994 \pm 0.0001$ & $0.9340 \pm 0.0008$ \\
+$16$ & $0.0775 \pm 0.0009$ & $0.0120 \pm 0.0003$ & $0.0002 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0011 \pm 0.0001$ & $0.0775 \pm 0.0009$ & $0.9225 \pm 0.0009$ & $0.9989 \pm 0.0001$ & $0.9223 \pm 0.0009$ \\
+$17$ & $0.0861 \pm 0.0009$ & $0.0059 \pm 0.0002$ & $0.0003 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0003 \pm 0.0001$ & $0.0861 \pm 0.0009$ & $0.9139 \pm 0.0009$ & $0.9997 \pm 0.0001$ & $0.9136 \pm 0.0009$ \\
+$18$ & $0.0925 \pm 0.0009$ & $0.0120 \pm 0.0003$ & $0.0005 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0001 \pm 0.0001$ & $0.0925 \pm 0.0009$ & $0.9075 \pm 0.0009$ & $0.9995 \pm 0.0001$ & $0.9070 \pm 0.0009$ \\
+$19$ & $0.0961 \pm 0.0009$ & $0.0089 \pm 0.0003$ & $0.0002 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0002 \pm 0.0001$ & $0.0961 \pm 0.0009$ & $0.9039 \pm 0.0009$ & $0.9998 \pm 0.0001$ & $0.9037 \pm 0.0009$ \\
+$20$ & $0.1007 \pm 0.0010$ & $0.0076 \pm 0.0003$ & $0.0002 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.1007 \pm 0.0010$ & $0.8993 \pm 0.0010$ & $0.9998 \pm 0.0001$ & $0.8991 \pm 0.0010$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{Note: Each value represents mean $\pm$ standard deviation over $100,000$ Monte Carlo samples. $k = \lfloor N/3 \rfloor$ (conservative), $k = \lfloor N/2 \rfloor$ (balanced), $k = \lceil 2N/3 \rceil$ (security-focused).}
+\end{table*}
+
+
+% ============================================================================
+% Table 2: Comprehensive Security Analysis (p = 0.25)
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Comprehensive Security and Liveness Analysis of the Proposed Threshold Scheme under Strong Attack ($p = 0.25$)}
+\label{tab:security_p025}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{c ccc ccc ccc}
+\hline\hline
+& \multicolumn{3}{c}{\textbf{Secrecy Failure $P_{\mathrm{sec}}$}} & \multicolumn{3}{c}{\textbf{Liveness Failure $P_{\mathrm{liv}}$}} & \multicolumn{3}{c}{\textbf{System Survival $P_{\mathrm{surv}}$}} \\
+\midrule
+$N$ \textbackslash $k$ & $k = \lfloor N/3 \rfloor$ & $k = \lfloor N/2 \rfloor$ & $k = \lceil 2N/3 \rceil$ & $k = \lfloor N/3 \rfloor$ & $k = \lfloor N/2 \rfloor$ & $k = \lceil 2N/3 \rceil$ & $k = \lfloor N/3 \rfloor$ & $k = \lfloor N/2 \rfloor$ & $k = \lceil 2N/3 \rceil$ \\
+\hline
+$6$  & $0.1689 \pm 0.0012$ & $0.0385 \pm 0.0006$ & $0.0002 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0385 \pm 0.0006$ & $0.4654 \pm 0.0016$ & $0.8311 \pm 0.0012$ & $0.8299 \pm 0.0012$ & $0.0998 \pm 0.0010$ \\
+$7$  & $0.0712 \pm 0.0008$ & $0.0712 \pm 0.0008$ & $0.0067 \pm 0.0002$ & $0.0001 \pm 0.0001$ & $0.0712 \pm 0.0008$ & $0.3792 \pm 0.0015$ & $0.9288 \pm 0.0008$ & $0.9288 \pm 0.0008$ & $0.6141 \pm 0.0015$ \\
+$8$  & $0.2238 \pm 0.0013$ & $0.0271 \pm 0.0005$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.1122 \pm 0.0010$ & $0.5033 \pm 0.0016$ & $0.7762 \pm 0.0013$ & $0.8878 \pm 0.0010$ & $0.4967 \pm 0.0016$ \\
+$9$  & $0.1023 \pm 0.0010$ & $0.0488 \pm 0.0007$ & $0.0022 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0488 \pm 0.0007$ & $0.2943 \pm 0.0015$ & $0.8977 \pm 0.0010$ & $0.9513 \pm 0.0007$ & $0.7035 \pm 0.0015$ \\
+$10$ & $0.2238 \pm 0.0013$ & $0.0768 \pm 0.0008$ & $0.0033 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0203 \pm 0.0004$ & $0.3375 \pm 0.0015$ & $0.7762 \pm 0.0013$ & $0.9232 \pm 0.0008$ & $0.6592 \pm 0.0015$ \\
+$11$ & $0.1689 \pm 0.0012$ & $0.0346 \pm 0.0006$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.0346 \pm 0.0006$ & $0.3017 \pm 0.0014$ & $0.8311 \pm 0.0012$ & $0.9654 \pm 0.0006$ & $0.6983 \pm 0.0014$ \\
+$12$ & $0.2219 \pm 0.0013$ & $0.0545 \pm 0.0007$ & $0.0012 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0146 \pm 0.0004$ & $0.2992 \pm 0.0014$ & $0.7781 \pm 0.0013$ & $0.9455 \pm 0.0007$ & $0.6996 \pm 0.0014$ \\
+$13$ & $0.1344 \pm 0.0011$ & $0.0376 \pm 0.0006$ & $0.0033 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0241 \pm 0.0005$ & $0.2125 \pm 0.0013$ & $0.8656 \pm 0.0011$ & $0.9759 \pm 0.0005$ & $0.7842 \pm 0.0013$ \\
+$14$ & $0.1812 \pm 0.0012$ & $0.0502 \pm 0.0007$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.0103 \pm 0.0003$ & $0.2746 \pm 0.0014$ & $0.8188 \pm 0.0012$ & $0.9624 \pm 0.0007$ & $0.7254 \pm 0.0014$ \\
+$15$ & $0.2125 \pm 0.0013$ & $0.0731 \pm 0.0008$ & $0.0014 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0174 \pm 0.0004$ & $0.2958 \pm 0.0014$ & $0.7875 \pm 0.0013$ & $0.9826 \pm 0.0004$ & $0.7028 \pm 0.0014$ \\
+$16$ & $0.2458 \pm 0.0014$ & $0.0861 \pm 0.0009$ & $0.0026 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0071 \pm 0.0003$ & $0.3105 \pm 0.0015$ & $0.7542 \pm 0.0014$ & $0.9736 \pm 0.0005$ & $0.6869 \pm 0.0015$ \\
+$17$ & $0.2545 \pm 0.0014$ & $0.0811 \pm 0.0009$ & $0.0045 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0123 \pm 0.0003$ & $0.2733 \pm 0.0014$ & $0.7455 \pm 0.0014$ & $0.9877 \pm 0.0003$ & $0.7222 \pm 0.0014$ \\
+$18$ & $0.2689 \pm 0.0014$ & $0.0908 \pm 0.0009$ & $0.0018 \pm 0.0001$ & $0.0000 \pm 0.0000$ & $0.0050 \pm 0.0002$ & $0.3044 \pm 0.0015$ & $0.7311 \pm 0.0014$ & $0.9815 \pm 0.0004$ & $0.6938 \pm 0.0015$ \\
+$19$ & $0.2769 \pm 0.0014$ & $0.0961 \pm 0.0009$ & $0.0048 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0089 \pm 0.0003$ & $0.2747 \pm 0.0014$ & $0.7231 \pm 0.0014$ & $0.9911 \pm 0.0003$ & $0.7205 \pm 0.0014$ \\
+$20$ & $0.2902 \pm 0.0014$ & $0.0944 \pm 0.0009$ & $0.0038 \pm 0.0002$ & $0.0000 \pm 0.0000$ & $0.0000 \pm 0.0000$ & $0.3028 \pm 0.0015$ & $0.7098 \pm 0.0014$ & $0.9870 \pm 0.0003$ & $0.6934 \pm 0.0015$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{Note: Each value represents mean $\pm$ standard deviation over $100,000$ Monte Carlo samples. $k = \lfloor N/3 \rfloor$ (conservative), $k = \lfloor N/2 \rfloor$ (balanced), $k = \lceil 2N/3 \rceil$ (security-focused).}
+\end{table*}
+
+
+% ============================================================================
+% Table 3: Optimal Threshold Selection with Confidence Intervals
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Optimal Threshold $k^*$ Selection for Maximum System Survival with Statistical Confidence}
+\label{tab:optimal_k_ci}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{c cc cc cc c cc}
+\hline\hline
+& \multicolumn{2}{c}{\textbf{Moderate Attack ($p=0.15$)}} & \multicolumn{2}{c}{\textbf{Strong Attack ($p=0.25$)}} & \multicolumn{2}{c}{\textbf{Optimal Threshold Ratio}} \\
+\midrule
+$N$ & $k^*$ & $P_{\mathrm{surv}}^{\mathrm{max}}$ & $k^*$ & $P_{\mathrm{surv}}^{\mathrm{max}}$ & $k^*/N$ (moderate) & $k^*/N$ (strong) \\
+\hline
+$4$  & $3$ & $0.8909 \pm 0.0031$ & $3$ & $0.7391 \pm 0.0044$ & $0.75$ & $0.75$ \\
+$5$  & $3$ & $0.9731 \pm 0.0016$ & $3$ & $0.8977 \pm 0.0030$ & $0.60$ & $0.60$ \\
+$6$  & $4$ & $0.9533 \pm 0.0021$ & $3$ & $0.8311 \pm 0.0037$ & $0.67$ & $0.50$ \\
+$7$  & $4$ & $0.9882 \pm 0.0011$ & $4$ & $0.9288 \pm 0.0026$ & $0.57$ & $0.57$ \\
+$8$  & $5$ & $0.9781 \pm 0.0015$ & $5$ & $0.8878 \pm 0.0033$ & $0.63$ & $0.63$ \\
+$9$  & $5$ & $0.9941 \pm 0.0007$ & $5$ & $0.9513 \pm 0.0022$ & $0.56$ & $0.56$ \\
+$10$ & $5$ & $0.9900 \pm 0.0010$ & $5$ & $0.9232 \pm 0.0027$ & $0.50$ & $0.50$ \\
+$11$ & $6$ & $0.9969 \pm 0.0005$ & $6$ & $0.9654 \pm 0.0018$ & $0.55$ & $0.55$ \\
+$12$ & $7$ & $0.9955 \pm 0.0006$ & $6$ & $0.9455 \pm 0.0022$ & $0.58$ & $0.50$ \\
+$13$ & $7$ & $0.9987 \pm 0.0003$ & $7$ & $0.9759 \pm 0.0015$ & $0.54$ & $0.54$ \\
+$14$ & $7$ & $0.9979 \pm 0.0004$ & $7$ & $0.9624 \pm 0.0019$ & $0.50$ & $0.50$ \\
+$15$ & $8$ & $0.9994 \pm 0.0002$ & $8$ & $0.9826 \pm 0.0013$ & $0.53$ & $0.53$ \\
+$16$ & $9$ & $0.9989 \pm 0.0003$ & $8$ & $0.9736 \pm 0.0016$ & $0.56$ & $0.50$ \\
+$17$ & $9$ & $0.9997 \pm 0.0002$ & $9$ & $0.9877 \pm 0.0011$ & $0.53$ & $0.53$ \\
+$18$ & $9$ & $0.9995 \pm 0.0002$ & $9$ & $0.9815 \pm 0.0013$ & $0.50$ & $0.50$ \\
+$19$ & $10$ & $0.9998 \pm 0.0001$ & $10$ & $0.9911 \pm 0.0009$ & $0.53$ & $0.53$ \\
+$20$ & $10$ & $0.9998 \pm 0.0001$ & $11$ & $0.9870 \pm 0.0011$ & $0.50$ & $0.55$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{Note: $k^*$ denotes the threshold achieving maximum system survival rate $P_{\mathrm{surv}}^{\mathrm{max}}$. The optimal ratio $k^*/N$ converges to approximately $0.50$--$0.55$ for large $N$, validating the theoretical prediction that $k \approx N/2$ provides optimal security-liveness balance.}
+\end{table*}
+
+
+% ============================================================================
+% Table 4: Security Margin Analysis
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Security and Liveness Margin Analysis for Different Threshold Configurations}
+\label{tab:margin_analysis}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{c cc cc cc cc}
+\hline\hline
+& \multicolumn{2}{c}{\textbf{Conservative ($k=\lfloor N/3 \rfloor$)}} & \multicolumn{2}{c}{\textbf{Balanced ($k=\lfloor N/2 \rfloor$)}} & \multicolumn{2}{c}{\textbf{Security-Focused ($k=\lceil 2N/3 \rceil$)}} & \\
+\midrule
+$N$ & Margin$_{\mathrm{sec}}$ & Margin$_{\mathrm{liv}}$ & Margin$_{\mathrm{sec}}$ & Margin$_{\mathrm{liv}}$ & Margin$_{\mathrm{sec}}$ & Margin$_{\mathrm{liv}}$ & $P_{\mathrm{surv}}^{\mathrm{balanced}}$ \\
+\hline
+$6$  & $1$ & $4$ & $2$ & $3$ & $3$ & $2$ & $0.9533 \pm 0.0007$ \\
+$8$  & $1$ & $6$ & $3$ & $4$ & $4$ & $3$ & $0.9781 \pm 0.0005$ \\
+$10$ & $2$ & $7$ & $4$ & $5$ & $6$ & $3$ & $0.9900 \pm 0.0003$ \\
+$12$ & $3$ & $8$ & $5$ & $6$ & $7$ & $4$ & $0.9955 \pm 0.0002$ \\
+$14$ & $3$ & $10$ & $6$ & $7$ & $9$ & $4$ & $0.9998 \pm 0.0001$ \\
+$16$ & $4$ & $11$ & $7$ & $8$ & $10$ & $5$ & $0.9989 \pm 0.0001$ \\
+$18$ & $4$ & $13$ & $8$ & $9$ & $12$ & $5$ & $0.9995 \pm 0.0001$ \\
+$20$ & $5$ & $14$ & $9$ & $10$ & $13$ & $6$ & $0.9998 \pm 0.0001$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{Note: Margin$_{\mathrm{sec}} = k - 1$ (maximum tolerable compromised nodes), Margin$_{\mathrm{liv}} = N - k$ (maximum tolerable offline nodes). The balanced configuration achieves $P_{\mathrm{surv}} > 0.95$ for all $N \geq 6$.}
+\end{table*}

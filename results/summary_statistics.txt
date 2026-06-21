@@ -1,0 +1,354 @@
+======================================================================
+MONTE CARLO SIMULATION SUMMARY STATISTICS
+======================================================================
+Generated: 2026-06-21 20:51:17
+Random Seed: 42
+MC Samples per combination: 100,000
+
+----------------------------------------------------------------------
+Attack Probability p = 0.15
+----------------------------------------------------------------------
+
+N =  4:
+  Optimal k = 3 (survival rate = 0.8909)
+    Secrecy failure:   0.0119
+    Liveness failure:  0.1091
+    Security margin:   2 nodes
+    Liveness margin:   1 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.4780
+    Liveness failure:  0.0005
+
+N =  5:
+  Optimal k = 3 (survival rate = 0.9731)
+    Secrecy failure:   0.0269
+    Liveness failure:  0.0269
+    Security margin:   2 nodes
+    Liveness margin:   2 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.5598
+    Liveness failure:  0.0001
+
+N =  6:
+  Optimal k = 4 (survival rate = 0.9533)
+    Secrecy failure:   0.0056
+    Liveness failure:  0.0467
+    Security margin:   3 nodes
+    Liveness margin:   2 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.6200
+    Liveness failure:  0.0000
+
+N =  7:
+  Optimal k = 4 (survival rate = 0.9882)
+    Secrecy failure:   0.0118
+    Liveness failure:  0.0118
+    Security margin:   3 nodes
+    Liveness margin:   3 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.6818
+    Liveness failure:  0.0000
+
+N =  8:
+  Optimal k = 5 (survival rate = 0.9781)
+    Secrecy failure:   0.0030
+    Liveness failure:  0.0219
+    Security margin:   4 nodes
+    Liveness margin:   3 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.7278
+    Liveness failure:  0.0000
+
+N =  9:
+  Optimal k = 5 (survival rate = 0.9941)
+    Secrecy failure:   0.0059
+    Liveness failure:  0.0059
+    Security margin:   4 nodes
+    Liveness margin:   4 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.7689
+    Liveness failure:  0.0000
+
+N = 10:
+  Optimal k = 5 (survival rate = 0.9900)
+    Secrecy failure:   0.0100
+    Liveness failure:  0.0015
+    Security margin:   4 nodes
+    Liveness margin:   5 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.8039
+    Liveness failure:  0.0000
+
+N = 11:
+  Optimal k = 6 (survival rate = 0.9969)
+    Secrecy failure:   0.0031
+    Liveness failure:  0.0031
+    Security margin:   5 nodes
+    Liveness margin:   5 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.8319
+    Liveness failure:  0.0000
+
+N = 12:
+  Optimal k = 7 (survival rate = 0.9955)
+    Secrecy failure:   0.0007
+    Liveness failure:  0.0045
+    Security margin:   6 nodes
+    Liveness margin:   5 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.8570
+    Liveness failure:  0.0000
+
+N = 13:
+  Optimal k = 7 (survival rate = 0.9987)
+    Secrecy failure:   0.0013
+    Liveness failure:  0.0013
+    Security margin:   6 nodes
+    Liveness margin:   6 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.8781
+    Liveness failure:  0.0000
+
+N = 14:
+  Optimal k = 7 (survival rate = 0.9979)
+    Secrecy failure:   0.0021
+    Liveness failure:  0.0002
+    Security margin:   6 nodes
+    Liveness margin:   7 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9001
+    Liveness failure:  0.0000
+
+N = 15:
+  Optimal k = 8 (survival rate = 0.9994)
+    Secrecy failure:   0.0006
+    Liveness failure:  0.0006
+    Security margin:   7 nodes
+    Liveness margin:   7 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9129
+    Liveness failure:  0.0000
+
+N = 16:
+  Optimal k = 9 (survival rate = 0.9989)
+    Secrecy failure:   0.0002
+    Liveness failure:  0.0011
+    Security margin:   8 nodes
+    Liveness margin:   7 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9268
+    Liveness failure:  0.0000
+
+N = 17:
+  Optimal k = 9 (survival rate = 0.9997)
+    Secrecy failure:   0.0003
+    Liveness failure:  0.0003
+    Security margin:   8 nodes
+    Liveness margin:   8 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9373
+    Liveness failure:  0.0000
+
+N = 18:
+  Optimal k = 9 (survival rate = 0.9995)
+    Secrecy failure:   0.0005
+    Liveness failure:  0.0001
+    Security margin:   8 nodes
+    Liveness margin:   9 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9462
+    Liveness failure:  0.0000
+
+N = 19:
+  Optimal k = 10 (survival rate = 0.9998)
+    Secrecy failure:   0.0002
+    Liveness failure:  0.0002
+    Security margin:   9 nodes
+    Liveness margin:   9 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9541
+    Liveness failure:  0.0000
+
+N = 20:
+  Optimal k = 10 (survival rate = 0.9998)
+    Secrecy failure:   0.0002
+    Liveness failure:  0.0000
+    Security margin:   9 nodes
+    Liveness margin:   10 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9615
+    Liveness failure:  0.0000
+
+----------------------------------------------------------------------
+Attack Probability p = 0.25
+----------------------------------------------------------------------
+
+N =  4:
+  Optimal k = 3 (survival rate = 0.7391)
+    Secrecy failure:   0.0517
+    Liveness failure:  0.2609
+    Security margin:   2 nodes
+    Liveness margin:   1 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.6862
+    Liveness failure:  0.0040
+
+N =  5:
+  Optimal k = 3 (survival rate = 0.8977)
+    Secrecy failure:   0.1023
+    Liveness failure:  0.1023
+    Security margin:   2 nodes
+    Liveness margin:   2 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.7624
+    Liveness failure:  0.0010
+
+N =  6:
+  Optimal k = 3 (survival rate = 0.8311)
+    Secrecy failure:   0.1689
+    Liveness failure:  0.0381
+    Security margin:   2 nodes
+    Liveness margin:   3 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.8213
+    Liveness failure:  0.0002
+
+N =  7:
+  Optimal k = 4 (survival rate = 0.9288)
+    Secrecy failure:   0.0712
+    Liveness failure:  0.0712
+    Security margin:   3 nodes
+    Liveness margin:   3 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.8676
+    Liveness failure:  0.0001
+
+N =  8:
+  Optimal k = 5 (survival rate = 0.8878)
+    Secrecy failure:   0.0271
+    Liveness failure:  0.1122
+    Security margin:   4 nodes
+    Liveness margin:   3 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9002
+    Liveness failure:  0.0000
+
+N =  9:
+  Optimal k = 5 (survival rate = 0.9513)
+    Secrecy failure:   0.0488
+    Liveness failure:  0.0488
+    Security margin:   4 nodes
+    Liveness margin:   4 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9251
+    Liveness failure:  0.0000
+
+N = 10:
+  Optimal k = 5 (survival rate = 0.9232)
+    Secrecy failure:   0.0768
+    Liveness failure:  0.0203
+    Security margin:   4 nodes
+    Liveness margin:   5 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9438
+    Liveness failure:  0.0000
+
+N = 11:
+  Optimal k = 6 (survival rate = 0.9654)
+    Secrecy failure:   0.0346
+    Liveness failure:  0.0346
+    Security margin:   5 nodes
+    Liveness margin:   5 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9569
+    Liveness failure:  0.0000
+
+N = 12:
+  Optimal k = 6 (survival rate = 0.9455)
+    Secrecy failure:   0.0545
+    Liveness failure:  0.0146
+    Security margin:   5 nodes
+    Liveness margin:   6 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9690
+    Liveness failure:  0.0000
+
+N = 13:
+  Optimal k = 7 (survival rate = 0.9759)
+    Secrecy failure:   0.0241
+    Liveness failure:  0.0241
+    Security margin:   6 nodes
+    Liveness margin:   6 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9763
+    Liveness failure:  0.0000
+
+N = 14:
+  Optimal k = 7 (survival rate = 0.9624)
+    Secrecy failure:   0.0376
+    Liveness failure:  0.0103
+    Security margin:   6 nodes
+    Liveness margin:   7 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9826
+    Liveness failure:  0.0000
+
+N = 15:
+  Optimal k = 8 (survival rate = 0.9826)
+    Secrecy failure:   0.0174
+    Liveness failure:  0.0174
+    Security margin:   7 nodes
+    Liveness margin:   7 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9869
+    Liveness failure:  0.0000
+
+N = 16:
+  Optimal k = 8 (survival rate = 0.9736)
+    Secrecy failure:   0.0264
+    Liveness failure:  0.0071
+    Security margin:   7 nodes
+    Liveness margin:   8 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9903
+    Liveness failure:  0.0000
+
+N = 17:
+  Optimal k = 9 (survival rate = 0.9877)
+    Secrecy failure:   0.0123
+    Liveness failure:  0.0123
+    Security margin:   8 nodes
+    Liveness margin:   8 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9925
+    Liveness failure:  0.0000
+
+N = 18:
+  Optimal k = 9 (survival rate = 0.9815)
+    Secrecy failure:   0.0185
+    Liveness failure:  0.0050
+    Security margin:   8 nodes
+    Liveness margin:   9 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9943
+    Liveness failure:  0.0000
+
+N = 19:
+  Optimal k = 10 (survival rate = 0.9911)
+    Secrecy failure:   0.0089
+    Liveness failure:  0.0089
+    Security margin:   9 nodes
+    Liveness margin:   9 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9961
+    Liveness failure:  0.0000
+
+N = 20:
+  Optimal k = 11 (survival rate = 0.9870)
+    Secrecy failure:   0.0038
+    Liveness failure:  0.0130
+    Security margin:   10 nodes
+    Liveness margin:   9 nodes
+  Worst case (k=1):
+    Secrecy failure:   0.9970
+    Liveness failure:  0.0000

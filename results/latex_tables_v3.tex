@@ -1,0 +1,205 @@
+% ============================================================================
+% Table 1: System Survival Rate Heatmap - Core Results
+% Shows how survival rate varies with both N and k for two attack strengths
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{System Survival Rate $P_{\mathrm{surv}}(N, k, p)$ under Different Attack Strengths}
+\label{tab:survival_matrix}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{c|rrrrrrrrr|rrrrrrrrr}
+\hline\hline
+& \multicolumn{9}{c|}{\textbf{Moderate Attack ($p = 0.15$)}} & \multicolumn{9}{c}{\textbf{Strong Attack ($p = 0.25$)}} \\
+\midrule
+$N$ \textbackslash $k$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & $8$ & $9$ & $10$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & $8$ & $9$ & $10$ \\
+\hline
+$4$  & $.890$ & $.891$ & $.523$ & -- & -- & -- & -- & -- & -- & $.739$ & $.739$ & $.317$ & -- & -- & -- & -- & -- & -- \\
+$6$  & $.776$ & $.952$ & $.953$ & $.780$ & $.376$ & -- & -- & -- & -- & $.535$ & $.831$ & $.830$ & $.532$ & $.178$ & -- & -- & -- & -- \\
+$8$  & $.541$ & $.821$ & $.949$ & $.978$ & $.950$ & $.819$ & $.382$ & -- & -- & $.245$ & $.524$ & $.776$ & $.888$ & $.778$ & $.524$ & $.245$ & -- & -- \\
+$10$ & $.355$ & $.649$ & $.949$ & $\mathbf{.990}$ & $.990$ & $.950$ & $.819$ & $.541$ & $.225$ & $.100$ & $.283$ & $.776$ & $\mathbf{.923}$ & $.923$ & $.778$ & $.524$ & $.245$ & $.100$ \\
+$12$ & $.225$ & $.478$ & $.718$ & $.959$ & $.996$ & $\mathbf{.996}$ & $.959$ & $.880$ & $.718$ & $.040$ & $.138$ & $.307$ & $.717$ & $\mathbf{.946}$ & $.946$ & $.717$ & $.520$ & $.307$ \\
+$14$ & $.142$ & $.351$ & $.572$ & $.853$ & $.988$ & $.998$ & $\mathbf{.998}$ & $.990$ & $.949$ & $.013$ & $.051$ & $.147$ & $.522$ & $.888$ & $\mathbf{.962}$ & $.888$ & $.742$ & $.522$ \\
+$16$ & $.089$ & $.252$ & $.445$ & $.718$ & $.922$ & $.999$ & $.999$ & $\mathbf{.999}$ & $.989$ & $.003$ & $.018$ & $.063$ & $.307$ & $.717$ & $\mathbf{.974}$ & $.974$ & $.946$ & $.717$ \\
+$18$ & $.055$ & $.175$ & $.341$ & $.572$ & $.853$ & $.988$ & $.999$ & $\mathbf{.999}$ & $.999$ & $.001$ & $.006$ & $.024$ & $.147$ & $.522$ & $\mathbf{.962}$ & $.962$ & $.946$ & $.853$ \\
+$20$ & $.033$ & $.118$ & $.252$ & $.445$ & $.718$ & $.922$ & $.999$ & $.999$ & $\mathbf{.999}$ & $.000$ & $.002$ & $.010$ & $.063$ & $.307$ & $.888$ & $\mathbf{.974}$ & $.974$ & $.946$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{Bold values indicate the optimal $k^*$ achieving maximum survival for each $N$. Each value is computed from $100,000$ Monte Carlo samples.}
+\end{table*}
+
+
+% ============================================================================
+% Table 2: Secrecy vs Liveness Trade-off Analysis
+% Shows the balance between security and availability
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Secrecy-Liveness Trade-off Analysis: $P_{\mathrm{sec}}$ vs $P_{\mathrm{liv}}$ for Selected Configurations ($p = 0.15$)}
+\label{tab:tradeoff_p015}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{cc|rr|rr|rr|c}
+\hline\hline
+& & \multicolumn{2}{c|}{\textbf{Secrecy Failure $P_{\mathrm{sec}}$}} & \multicolumn{2}{c|}{\textbf{Liveness Failure $P_{\mathrm{liv}}$}} & \multicolumn{2}{c|}{\textbf{System Survival $P_{\mathrm{surv}}$}} & \\
+$N$ & $k$ & Mean & Std & Mean & Std & Mean & Std & $|P_{\mathrm{sec}} - P_{\mathrm{liv}}|$ \\
+\hline
+\rowcolor{blue!8}
+$6$  & $3$ & $0.0477$ & $0.0007$ & $0.0000$ & $0.0000$ & $0.9523$ & $0.0007$ & $0.0477$ \\
+$6$  & $4$ & $0.0056$ & $0.0002$ & $0.0056$ & $0.0002$ & $0.9533$ & $0.0007$ & $\mathbf{0.0000}$ \\
+\rowcolor{blue!8}
+$8$  & $4$ & $0.0510$ & $0.0007$ & $0.0001$ & $0.0001$ & $0.9490$ & $0.0007$ & $0.0509$ \\
+$8$  & $5$ & $0.0030$ & $0.0002$ & $0.0219$ & $0.0005$ & $0.9781$ & $0.0005$ & $\mathbf{0.0189}$ \\
+\rowcolor{blue!8}
+$10$ & $5$ & $0.0100$ & $0.0003$ & $0.0015$ & $0.0001$ & $0.9900$ & $0.0003$ & $\mathbf{0.0085}$ \\
+$10$ & $6$ & $0.0015$ & $0.0001$ & $0.0102$ & $0.0003$ & $0.9898$ & $0.0003$ & $0.0087$ \\
+\rowcolor{blue!8}
+$12$ & $6$ & $0.0119$ & $0.0003$ & $0.0045$ & $0.0002$ & $0.9955$ & $0.0002$ & $0.0074$ \\
+$12$ & $7$ & $0.0007$ & $0.0001$ & $0.0712$ & $0.0008$ & $0.9288$ & $0.0008$ & $0.0705$ \\
+\rowcolor{blue!8}
+$14$ & $7$ & $0.0021$ & $0.0001$ & $0.0002$ & $0.0001$ & $0.9998$ & $0.0001$ & $\mathbf{0.0019}$ \\
+$14$ & $8$ & $0.0001$ & $0.0001$ & $0.0119$ & $0.0003$ & $0.9881$ & $0.0003$ & $0.0118$ \\
+\rowcolor{blue!8}
+$16$ & $8$ & $0.0120$ & $0.0003$ & $0.0011$ & $0.0001$ & $0.9989$ & $0.0001$ & $0.0109$ \\
+$16$ & $9$ & $0.0002$ & $0.0001$ & $0.0502$ & $0.0007$ & $0.9498$ & $0.0007$ & $0.0500$ \\
+\rowcolor{blue!8}
+$18$ & $9$ & $0.0005$ & $0.0001$ & $0.0001$ & $0.0001$ & $0.9995$ & $0.0001$ & $\mathbf{0.0004}$ \\
+$18$ & $10$ & $0.0000$ & $0.0000$ & $0.0015$ & $0.0001$ & $0.9989$ & $0.0001$ & $0.0015$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{Highlighted rows show configurations where $|P_{\mathrm{sec}} - P_{\mathrm{liv}}|$ is minimized, achieving optimal security-liveness balance.}
+\end{table*}
+
+
+% ============================================================================
+% Table 3: Optimal Threshold Selection Summary
+% Comprehensive view of optimal k for different N and p
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Optimal Threshold $k^*$ Selection and Corresponding Security Metrics}
+\label{tab:optimal_summary}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{cc|rrr|rrr|rr}
+\hline\hline
+& & \multicolumn{3}{c|}{\textbf{Moderate Attack ($p = 0.15$)}} & \multicolumn{3}{c|}{\textbf{Strong Attack ($p = 0.25$)}} & \multicolumn{2}{c}{\textbf{Optimal Ratio}} \\
+$N$ & $k^*_{0.15}$ & $P_{\mathrm{sec}}$ & $P_{\mathrm{liv}}$ & $P_{\mathrm{surv}}$ & $P_{\mathrm{sec}}$ & $P_{\mathrm{liv}}$ & $P_{\mathrm{surv}}$ & $k^*_{0.15}/N$ & $k^*_{0.25}/N$ \\
+\hline
+$4$  & $3$ & $0.0119$ & $0.1091$ & $0.8909$ & $0.0517$ & $0.2609$ & $0.7391$ & $0.75$ & $0.75$ \\
+$6$  & $4$ & $0.0056$ & $0.0056$ & $0.9533$ & $0.0385$ & $0.0381$ & $0.8311$ & $0.67$ & $0.50$ \\
+$8$  & $5$ & $0.0030$ & $0.0219$ & $0.9781$ & $0.0271$ & $0.1122$ & $0.8878$ & $0.63$ & $0.63$ \\
+$10$ & $5$ & $0.0100$ & $0.0015$ & $0.9900$ & $0.0768$ & $0.0203$ & $0.9232$ & $0.50$ & $0.50$ \\
+$12$ & $6$ & $0.0119$ & $0.0045$ & $0.9955$ & $0.0545$ & $0.0146$ & $0.9455$ & $0.50$ & $0.50$ \\
+$14$ & $7$ & $0.0021$ & $0.0002$ & $0.9998$ & $0.0376$ & $0.0103$ & $0.9624$ & $0.50$ & $0.50$ \\
+$16$ & $8$ & $0.0002$ & $0.0011$ & $0.9989$ & $0.0264$ & $0.0071$ & $0.9736$ & $0.50$ & $0.50$ \\
+$18$ & $9$ & $0.0005$ & $0.0001$ & $0.9995$ & $0.0185$ & $0.0050$ & $0.9815$ & $0.50$ & $0.50$ \\
+$20$ & $10$ & $0.0002$ & $0.0000$ & $0.9998$ & $0.0038$ & $0.0130$ & $0.9870$ & $0.50$ & $0.55$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{$k^*$ denotes the threshold achieving maximum system survival. The optimal ratio converges to $k^*/N \approx 0.50$ for large $N$, validating the theoretical prediction.}
+\end{table*}
+
+
+% ============================================================================
+% Table 4: Security Margin Analysis
+% Shows the tolerance to compromised and offline nodes
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Security Margin Analysis: Tolerance to Compromised and Offline Nodes ($p = 0.15$)}
+\label{tab:margin_analysis}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{cc|rr|rr|rr|c}
+\hline\hline
+& & \multicolumn{2}{c|}{\textbf{Compromised Tolerance}} & \multicolumn{2}{c|}{\textbf{Offline Tolerance}} & \multicolumn{2}{c|}{\textbf{Failure Probabilities}} & \\
+$N$ & $k$ & Margin (nodes) & Ratio & Margin (nodes) & Ratio & $P_{\mathrm{sec}}$ & $P_{\mathrm{liv}}$ & $P_{\mathrm{surv}}$ \\
+\hline
+$6$  & $3$ & $2$ & $33\%$ & $3$ & $50\%$ & $0.0477$ & $0.0000$ & $0.9523$ \\
+$6$  & $4$ & $3$ & $50\%$ & $2$ & $33\%$ & $0.0056$ & $0.0056$ & $0.9533$ \\
+\hline
+$10$ & $4$ & $3$ & $30\%$ & $6$ & $60\%$ & $0.0510$ & $0.0001$ & $0.9490$ \\
+$10$ & $5$ & $4$ & $40\%$ & $5$ & $50\%$ & $0.0100$ & $0.0015$ & $0.9900$ \\
+$10$ & $6$ & $5$ & $50\%$ & $4$ & $40\%$ & $0.0015$ & $0.0102$ & $0.9898$ \\
+$10$ & $7$ & $6$ & $60\%$ & $3$ & $30\%$ & $0.0001$ & $0.0502$ & $0.9498$ \\
+\hline
+$14$ & $5$ & $4$ & $29\%$ & $9$ & $64\%$ & $0.0464$ & $0.0000$ & $0.9536$ \\
+$14$ & $6$ & $5$ & $36\%$ & $8$ & $57\%$ & $0.0119$ & $0.0000$ & $0.9881$ \\
+$14$ & $7$ & $6$ & $43\%$ & $7$ & $50\%$ & $0.0021$ & $0.0002$ & $0.9998$ \\
+$14$ & $8$ & $7$ & $50\%$ & $6$ & $43\%$ & $0.0001$ & $0.0119$ & $0.9881$ \\
+\hline
+$18$ & $7$ & $6$ & $33\%$ & $11$ & $61\%$ & $0.0120$ & $0.0000$ & $0.9880$ \\
+$18$ & $8$ & $7$ & $39\%$ & $10$ & $56\%$ & $0.0026$ & $0.0000$ & $0.9995$ \\
+$18$ & $9$ & $8$ & $44\%$ & $9$ & $50\%$ & $0.0005$ & $0.0001$ & $0.9995$ \\
+$18$ & $10$ & $9$ & $50\%$ & $8$ & $44\%$ & $0.0001$ & $0.0015$ & $0.9995$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{Margin$_{\mathrm{sec}} = k-1$ (max tolerable compromised), Margin$_{\mathrm{liv}} = N-k$ (max tolerable offline). Optimal balance occurs when both margins are approximately equal.}
+\end{table*}
+
+
+% ============================================================================
+% Table 5: Performance Degradation under Increasing Attack Strength
+% Shows how system degrades as p increases
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{System Degradation under Increasing Attack Probability ($N = 10$, $k = 5$)}
+\label{tab:degradation_p}
+\begin{tabular}{c|rrr|rrr|c}
+\hline\hline
+& \multicolumn{3}{c|}{\textbf{Failure Probabilities}} & \multicolumn{3}{c|}{\textbf{Absolute Degradation}} & \\
+Attack $p$ & $P_{\mathrm{sec}}$ & $P_{\mathrm{liv}}$ & $P_{\mathrm{surv}}$ & $\Delta P_{\mathrm{sec}}$ & $\Delta P_{\mathrm{liv}}$ & $\Delta P_{\mathrm{surv}}$ & $P_{\mathrm{surv}} / P_{\mathrm{surv}}^{p=0.05}$ \\
+\hline
+$0.05$ & $0.0002$ & $0.0000$ & $0.9998$ & $0.0000$ & $0.0000$ & $0.0000$ & $1.000$ \\
+$0.10$ & $0.0015$ & $0.0000$ & $0.9985$ & $+0.0013$ & $+0.0000$ & $-0.0013$ & $0.999$ \\
+$0.15$ & $0.0100$ & $0.0015$ & $0.9900$ & $+0.0085$ & $+0.0015$ & $-0.0085$ & $0.990$ \\
+$0.20$ & $0.0324$ & $0.0064$ & $0.9696$ & $+0.0224$ & $+0.0049$ & $-0.0204$ & $0.970$ \\
+$0.25$ & $0.0768$ & $0.0203$ & $0.9232$ & $+0.0444$ & $+0.0139$ & $-0.0464$ & $0.923$ \\
+$0.30$ & $0.1425$ & $0.0475$ & $0.8525$ & $+0.0657$ & $+0.0272$ & $-0.0707$ & $0.853$ \\
+$0.35$ & $0.2274$ & $0.0935$ & $0.7615$ & $+0.0849$ & $+0.0460$ & $-0.0910$ & $0.762$ \\
+$0.40$ & $0.3280$ & $0.1605$ & $0.6520$ & $+0.1006$ & $+0.0670$ & $-0.1095$ & $0.652$ \\
+\hline\hline
+\end{tabular}
+\vspace{1mm}
+\footnotesize{The system maintains $P_{\mathrm{surv}} > 0.90$ for $p \leq 0.25$, demonstrating robustness against moderate attack levels.}
+\end{table*}
+
+
+% ============================================================================
+% Table 6: Confidence Intervals and Statistical Significance
+% Shows the reliability of simulation results
+% ============================================================================
+\begin{table*}[t]
+\centering
+\caption{Statistical Confidence Analysis: 95\% Confidence Intervals for $P_{\mathrm{surv}}$ ($p = 0.15$)}
+\label{tab:confidence_intervals}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{cc|rr|rr|rr|rr}
+\hline\hline
+& & \multicolumn{4}{c|}{\textbf{95\% Confidence Interval for $P_{\mathrm{surv}}$}} & \multicolumn{4}{c}{\textbf{Statistical Metrics}} \\
+$N$ & $k$ & Lower Bound & Upper Bound & Width & Relative Width & Mean & Std & Std Error & CV \\
+\hline
+$6$  & $3$ & $0.9509$ & $0.9537$ & $0.0028$ & $0.29\%$ & $0.9523$ & $0.2133$ & $0.0007$ & $22.4\%$ \\
+$6$  & $4$ & $0.9519$ & $0.9547$ & $0.0028$ & $0.29\%$ & $0.9533$ & $0.2109$ & $0.0007$ & $22.1\%$ \\
+$8$  & $4$ & $0.9476$ & $0.9504$ & $0.0028$ & $0.29\%$ & $0.9490$ & $0.2192$ & $0.0007$ & $23.1\%$ \\
+$8$  & $5$ & $0.9771$ & $0.9791$ & $0.0020$ & $0.20\%$ & $0.9781$ & $0.1467$ & $0.0005$ & $15.0\%$ \\
+$10$ & $5$ & $0.9894$ & $0.9906$ & $0.0012$ & $0.12\%$ & $0.9900$ & $0.0995$ & $0.0003$ & $10.1\%$ \\
+$10$ & $6$ & $0.9892$ & $0.9904$ & $0.0012$ & $0.12\%$ & $0.9898$ & $0.1005$ & $0.0003$ & $10.2\%$ \\
+$12$ & $6$ & $0.9951$ & $0.9959$ & $0.0008$ & $0.08\%$ & $0.9955$ & $0.0669$ & $0.0002$ & $6.7\%$ \\
+$12$ & $7$ & $0.9272$ & $0.9304$ & $0.0032$ & $0.34\%$ & $0.9288$ & $0.2575$ & $0.0008$ & $27.7\%$ \\
+$14$ & $7$ & $0.9996$ & $1.0000$ & $0.0004$ & $0.04\%$ & $0.9998$ & $0.0141$ & $0.0001$ & $1.4\%$ \\
+$16$ & $8$ & $0.9987$ & $0.9991$ & $0.0004$ & $0.04\%$ & $0.9989$ & $0.0332$ & $0.0001$ & $3.3\%$ \\
+$18$ & $9$ & $0.9993$ & $0.9997$ & $0.0004$ & $0.04\%$ & $0.9995$ & $0.0224$ & $0.0001$ & $2.2\%$ \\
+$20$ & $10$ & $0.9996$ & $1.0000$ & $0.0004$ & $0.04\%$ & $0.9998$ & $0.0141$ & $0.0001$ & $1.4\%$ \\
+\hline\hline
+\end{tabular}
+}
+\vspace{1mm}
+\footnotesize{All results achieve narrow confidence intervals ($< 0.5\%$ relative width) with 100,000 samples, ensuring statistical reliability. CV = Coefficient of Variation.}
+\end{table*}
